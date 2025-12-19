@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Business Expense Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Business Dashboard</h1>
+    <p class="subtitle">Yashraj & Divyansh</p>
+
+    <!-- INVESTMENT -->
+    <section class="card">
+      <h2>Total Investment</h2>
+
+      <p class="big-number">₹<span id="totalInvestment">0</span></p>
+
+      <div class="shares">
+        <p>Yashraj Share: <strong><span id="yashrajShare">0</span>%</strong></p>
+        <p>Divyansh Share: <strong><span id="divyanshShare">0</span>%</strong></p>
+      </div>
+    </section>
+
+    <!-- TOTAL EXPENSE -->
+    <section class="card">
+      <h2>Total Money Spent</h2>
+      <p class="big-number">₹<span id="totalSpent">0</span></p>
+    </section>
+
+    <!-- EXPENSE LIST -->
+    <section class="card">
+      <h2>Expense Breakdown</h2>
+      <ul id="expenseList"></ul>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
